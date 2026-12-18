@@ -1,0 +1,58 @@
+:root {
+  /* Core Palette (Specified) */
+  --bg-navy: #071426;
+  --bg-midnight: #0B1930;
+  --bg-elevated: #102342;
+  --bg-deep: #040C18;
+  --accent-gold: #D6AD60;
+  --accent-gold-soft: rgba(214, 173, 96, 0.16);
+  --accent-gold-bright: #E8C784;
+  --accent-cyan: #42D9E8;
+  --accent-cyan-soft: rgba(66, 217, 232, 0.14);
+  --text-primary: #F4F4F4;
+  --text-secondary: #C5D2E3;
+  --text-muted: #8EA4C2;
+
+  /* Glassmorphism & Borders */
+  --glass-bg: rgba(11, 25, 48, 0.72);
+  --glass-bg-strong: rgba(7, 20, 38, 0.9);
+  --glass-border: rgba(66, 217, 232, 0.22);
+  --glass-border-gold: rgba(214, 173, 96, 0.34);
+  --glass-highlight: rgba(255, 255, 255, 0.06);
+
+  /* Semantic Status */
+  --status-success: #34D399;
+  --status-warning: #FBBF24;
+  --status-danger: #F87171;
+
+  /* Typography */
+  --font-display: 'Cinzel', 'Noto Serif Devanagari', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.45rem, 2.2vw, 1.85rem);
+  --text-3xl: clamp(1.85rem, 3.2vw, 2.6rem);
+  --text-hero: clamp(2.1rem, 4.6vw, 4.2rem);
+
+  /* Layout & Spacing */
+  --container-max: 1280px;
+  --nav-height: 74px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* Shadows & Glows */
+  --shadow-card: 0 20px 50px rgba(2, 8, 18, 0.55);
+  --glow-cyan: 0 0 28px rgba(66, 217, 232, 0.22);
+  --glow-gold: 0 0 28px rgba(214, 173, 96, 0.22);
+
+  /* Transitions */
+  --ease-museum: cubic-bezier(0.22, 1, 0.36, 1);
+}
